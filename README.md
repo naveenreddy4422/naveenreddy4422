@@ -58,9 +58,6 @@ Beyond my day job, I create content to share what I learn with the community acr
 
 ## Connect With Me
 
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@naveenreddy4422)
-[![Medium](https://img.shields.io/badge/Medium-Read%20my%20blogs-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@naveenreddy4422)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/naveenreddy4422)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naveen-kumar-reddy-shyamagari-1b04b2156/)
 
 ---
